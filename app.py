@@ -4,7 +4,7 @@ import streamlit as st
 
 # Lendo os dados
 # ATENÇÃO: O nome do arquivo aqui deve ser idêntico ao que está na sua pasta
-car_data = pd.read_csv(r'C:\Users\lucia\Desktop\SPRINT5PROJETO\Sprint5\vehicles.csv') 
+car_data = pd.read_csv('vehicles.csv')
 
 # Título
 st.header('Dashboard de Vendas de Carros')
