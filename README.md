@@ -20,3 +20,5 @@ Este projeto é uma ferramenta interativa desenvolvida para realizar uma anális
 2. Instale as dependências listadas no `requirements.txt`.
 3. Execute o comando:
    `streamlit run app.py`
+## Acesso ao site
+ - https://sprint5-9qmh.onrender.com
